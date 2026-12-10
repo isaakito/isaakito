@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/profile-card.svg" alt="Tarjeta de perfil de Isaac Aparicio Bravo" width="860" />
-
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Estudiante+de+Ingenier%C3%ADa+en+Ciencias+de+la+Computaci%C3%B3n;Python+%C2%B7+Visi%C3%B3n+por+Computadora+%C2%B7+IA;Disponible+para+pr%C3%A1cticas+y+freelance" alt="Texto animado" />
-</a>
+<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/profile.svg" alt="Tarjeta de perfil animada de Isaac Aparicio Bravo" width="885" />
 
 </div>
 
