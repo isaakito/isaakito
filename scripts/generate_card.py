@@ -37,8 +37,7 @@ PROFILE_FIELDS = [
     ("Stack.Datos", "postgresql, mysql, numpy, opencv"),
     ("Stack.Tools", "git, github, vscode, linux, arduino"),
     ("Intereses", "machine learning, análisis de datos"),
-    ("Contacto.GitHub", f"github.com/{LOGIN}"),
-    ("Contacto.Email", "isaacapariciobravo33@gmail.com"),
+    ("Estado", "disponible para prácticas y freelance"),
 ]
 
 # ---- Kali color scheme -----------------------------------------------------
@@ -64,11 +63,11 @@ PROMPT_GAP_TIME = 0.4
 PROMPT_CHAR_W = 9.0
 
 # RAMP = " .:-=+*#%@"
-RAMP = " .:+#@"
+RAMP = " .:-=+*#%@"
 
 CELL_W = 8.4
 CELL_H = 15.0
-ART_COLS = 40
+ART_COLS = 64
 
 TITLEBAR_H = 34
 
@@ -496,16 +495,7 @@ def main():
         print("no avatar found, using procedural Kali-dragon placeholder art")
         art_rows = ascii_rows_dragon()
 
-    stats = fetch_github_stats(LOGIN, TOKEN)
-
     fields = list(PROFILE_FIELDS)
-    fields.extend([
-        ("GitHub.Repos", stats["repos"]),
-        ("GitHub.Estrellas", stats["stars"]),
-        ("GitHub.Seguidores", stats["followers"]),
-        ("GitHub.Lenguajes", stats["top_languages"]),
-        ("GitHub.Contribuciones", stats["contributions"])
-    ])
 
     svg = build_svg(art_rows, fields)
     os.makedirs(os.path.dirname(OUT_PATH) or ".", exist_ok=True)
