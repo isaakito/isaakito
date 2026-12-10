@@ -16,6 +16,26 @@ Soy estudiante de séptimo semestre de **Ingeniería en Ciencias de la Computaci
 
 ---
 
+### Experiencia
+
+**La Divina — Desarrollo web** · Puebla, México · Actualidad
+- Desarrollo y mantenimiento del sitio web del bar y restaurante con HTML y CSS.
+
+**Imprenta Crea Diseño — Vinculación profesional** · Puebla, México · 2026
+- Organización de información con Excel, generación de reportes y apoyo en la solución de fallas del sistema.
+
+---
+
+### Formación
+
+**Ingeniería en Ciencias de la Computación** — Instituto de Estudios Superiores A.C. · 2023 – actualidad (7.º semestre)
+
+Cursos:
+- Robótica y Mecatrónica — Instituto de Estudios Superiores A.C. (2026).
+- Análisis y Gestión del Riesgo — Santander Open Academy (2026).
+
+---
+
 ### Conecta conmigo
 
 <p align="center">
