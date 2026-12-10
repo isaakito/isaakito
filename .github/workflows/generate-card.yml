@@ -27,12 +27,11 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install pillow requests numpy
+        run: pip install pillow numpy
 
       - name: Generate animated ASCII profile card
         env:
           GITHUB_LOGIN: isaakito
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OUT_PATH: assets/profile.svg
         run: python scripts/generate_card.py
 

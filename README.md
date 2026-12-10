@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/profile.svg" alt="Tarjeta de perfil animada de Isaac Aparicio Bravo" width="885" />
+<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/profile.svg" alt="Tarjeta de perfil animada de Isaac Aparicio Bravo" width="100%" />
 
 </div>
 
@@ -19,9 +19,9 @@ Soy estudiante de séptimo semestre de **Ingeniería en Ciencias de la Computaci
 ### Conecta conmigo
 
 <p align="center">
-  <a href="https://github.com/isaakito"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:isaacapariciobravo33@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>
-  <a href="https://github.com/isaakito?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-000000?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositorios" /></a>
+  <a href="https://github.com/isaakito"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/isaakito?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-0d1117?style=for-the-badge&logo=googledrive&logoColor=58A6FF" alt="Repositorios" /></a>
+  <a href="https://isaakito.github.io/la-divina-web/"><img src="https://img.shields.io/badge/La%20Divina-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="La Divina en vivo" /></a>
 </p>
 
 ---
@@ -34,23 +34,12 @@ Soy estudiante de séptimo semestre de **Ingeniería en Ciencias de la Computaci
 
 ---
 
-### Estadísticas de GitHub
+### Áreas de interés
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=isaakito&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&locale=es" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaakito&layout=compact&theme=github_dark&hide_border=true&locale=es" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=isaakito&theme=github-dark-blue&hide_border=true&locale=es" alt="Racha de contribuciones" />
-</p>
-
----
-
-### Actividad de contribución
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isaakito&theme=github-compact&hide_border=true&area=true" alt="Gráfica de actividad de contribución" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/An%C3%A1lisis%20de%20datos-0d1117?style=for-the-badge&logo=pandas&logoColor=white" alt="Análisis de datos" />
 </p>
 
 ---
