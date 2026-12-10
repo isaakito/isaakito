@@ -5,73 +5,116 @@
 
 </div>
 
----
-
-### Sobre mí
-
-Soy estudiante de séptimo semestre de **Ingeniería en Ciencias de la Computación** en Puebla, México. Me enfoco en **Python, visión por computadora, análisis de datos e inteligencia artificial**, y tengo experiencia en desarrollo web, automatización y soporte de sistemas.
-
-- Desarrollé un sistema de asistencia por reconocimiento facial con InsightFace, PostgreSQL y PyQt6.
-- Me interesan el Machine Learning, la visión por computadora y el análisis de datos.
-- Estoy disponible para **prácticas profesionales, proyectos freelance y colaboración**.
+<br>
 
 ---
 
-### Experiencia
-
-**La Divina — Desarrollo web** · Puebla, México · Actualidad
-- Desarrollo y mantenimiento del sitio web del bar y restaurante con HTML y CSS.
-
-**Imprenta Crea Diseño — Vinculación profesional** · Puebla, México · 2026
-- Organización de información con Excel, generación de reportes y apoyo en la solución de fallas del sistema.
-
----
-
-### Formación
-
-**Ingeniería en Ciencias de la Computación** — Instituto de Estudios Superiores A.C. · 2023 – actualidad (7.º semestre)
-
-Cursos:
-- Robótica y Mecatrónica — Instituto de Estudios Superiores A.C. (2026).
-- Análisis y Gestión del Riesgo — Santander Open Academy (2026).
-
----
-
-### Conecta conmigo
+<h3 align="center">Sobre mí</h3>
 
 <p align="center">
-  <a href="https://github.com/isaakito"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/isaakito?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-0d1117?style=for-the-badge&logo=googledrive&logoColor=58A6FF" alt="Repositorios" /></a>
-  <a href="https://isaakito.github.io/la-divina-web/"><img src="https://img.shields.io/badge/La%20Divina-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="La Divina en vivo" /></a>
+  Estudiante de séptimo semestre de <b>Ingeniería en Ciencias de la Computación</b> en Puebla, México.<br>
+  Me enfoco en <b>Python</b>, <b>visión por computadora</b>, <b>análisis de datos</b> e <b>inteligencia artificial</b>.<br>
+  Tengo experiencia en desarrollo web, automatización y soporte de sistemas.
 </p>
-
----
-
-### Tecnologías y herramientas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,html,css,js,mysql,postgres,git,github,vscode,linux,arduino&theme=dark&perline=7" alt="Tecnologías y herramientas" />
+  <img src="https://img.shields.io/badge/Disponible%20para%20pr%C3%A1cticas%20y%20freelance-000000?style=for-the-badge&logo=github&logoColor=9ECE6A" alt="Disponible para prácticas y freelance" />
 </p>
+
+<br>
 
 ---
 
-### Áreas de interés
+<h3 align="center">Experiencia</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="Computer Vision" />
-  <img src="https://img.shields.io/badge/An%C3%A1lisis%20de%20datos-0d1117?style=for-the-badge&logo=pandas&logoColor=white" alt="Análisis de datos" />
+  <b>La Divina — Desarrollo web</b><br>
+  <sub>Puebla, México · Actualidad</sub><br>
+  Desarrollo y mantenimiento del sitio web del bar y restaurante con HTML y CSS.
 </p>
+
+<p align="center">
+  <b>Imprenta Crea Diseño — Vinculación profesional</b><br>
+  <sub>Puebla, México · 2026</sub><br>
+  Organización de información con Excel, generación de reportes y apoyo en la solución de fallas del sistema.
+</p>
+
+<br>
 
 ---
 
-### Proyectos destacados
+<h3 align="center">Formación</h3>
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [Sistema de asistencia por reconocimiento facial](https://github.com/isaakito/sistema-asistencia-facial) | Reconocimiento facial en tiempo real con control de acceso y reportes de asistencia. | Python, InsightFace, PostgreSQL, FAISS, PyQt6 |
-| [La Divina — Sitio web](https://github.com/isaakito/la-divina-web) | Sitio web real para un bar y restaurante, responsivo y con animaciones. | HTML, CSS, JavaScript |
-| [Perceptrón básico](https://github.com/isaakito/perceptron-basico) | Perceptrón implementado desde cero para la compuerta lógica AND. | Python |
+<p align="center">
+  <b>Ingeniería en Ciencias de la Computación</b><br>
+  <sub>Instituto de Estudios Superiores A.C. · 2023 – actualidad (7.º semestre)</sub>
+</p>
+
+<p align="center">
+  <b>Cursos</b><br>
+  <sub>Robótica y Mecatrónica — Instituto de Estudios Superiores A.C. (2026)</sub><br>
+  <sub>Análisis y Gestión del Riesgo — Santander Open Academy (2026)</sub>
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Conecta conmigo</h3>
+
+<p align="center">
+  <a href="https://github.com/isaakito"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/isaakito?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-000000?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositorios" /></a>
+  <a href="https://isaakito.github.io/la-divina-web/"><img src="https://img.shields.io/badge/La%20Divina-000000?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="La Divina en vivo" /></a>
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Tecnologías y herramientas</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,html,css,js,mysql,postgres,git,github,vscode,linux,arduino,tensorflow,pytorch,opencv,sklearn&theme=dark&perline=9" alt="Tecnologías y herramientas" />
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Áreas de interés</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-000000?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-000000?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/An%C3%A1lisis%20de%20datos-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="Análisis de datos" />
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Proyectos destacados</h3>
+
+<p align="center">
+  <a href="https://github.com/isaakito/sistema-asistencia-facial"><b>Sistema de asistencia por reconocimiento facial</b></a><br>
+  <sub>Python · InsightFace · PostgreSQL · FAISS · PyQt6</sub><br>
+  <sub>Reconocimiento facial en tiempo real con control de acceso y reportes de asistencia.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/isaakito/la-divina-web"><b>La Divina — Sitio web</b></a><br>
+  <sub>HTML · CSS · JavaScript</sub><br>
+  <sub>Sitio web real para un bar y restaurante, responsivo y con animaciones.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/isaakito/perceptron-basico"><b>Perceptrón básico</b></a><br>
+  <sub>Python</sub><br>
+  <sub>Perceptrón implementado desde cero para la compuerta lógica AND.</sub>
+</p>
+
+<br>
 
 ---
 
