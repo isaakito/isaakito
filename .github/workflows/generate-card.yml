@@ -8,7 +8,8 @@ on:
     branches:
       - main
     paths-ignore:
-      - "assets/profile.svg"
+      - "assets/avatar.svg"
+      - "assets/profile-card.svg"
 
 permissions:
   contents: write
@@ -32,13 +33,14 @@ jobs:
       - name: Generate animated ASCII profile card
         env:
           GITHUB_LOGIN: isaakito
-          OUT_PATH: assets/profile.svg
+          OUT_PATH: assets/profile-card.svg
+          AVATAR_OUT: assets/avatar.svg
         run: python scripts/generate_card.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/profile.svg
+          git add assets/avatar.svg assets/profile-card.svg
           git diff --staged --quiet || git commit -m "chore: refresh ascii profile card"
           git push

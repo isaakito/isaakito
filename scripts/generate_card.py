@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
-Kali-Linux-terminal-styled neofetch profile SVG generator.
+Terminal-styled neofetch profile SVG generator.
 
-Same engine as the original script, but wrapped in a dark terminal window
-(title bar + traffic-light dots) and recolored to match the classic
-Kali look: red "user@host" header/prompt, cyan/blue field values,
-light-blue ASCII art, navy window background.
+Renders two matching cards inside a dark terminal window (title bar +
+traffic-light dots): an ASCII portrait card and an info card with the
+profile fields. Theme: Tokyo Night (blue header, purple values, sky-cyan
+ASCII art).
 
 Env vars:
-  GITHUB_LOGIN   - github username to fetch stats for (required)
-  GITHUB_TOKEN   - token with at least public read access (required for live stats)
+  GITHUB_LOGIN   - github username shown in the header/prompt (default: isaakito)
   AVATAR_PATH    - optional explicit path to an avatar image
-  OUT_PATH       - output svg path (default: profile.svg)
+  OUT_PATH       - info card output path (default: assets/profile-card.svg)
+  AVATAR_OUT     - portrait card output path (default: assets/avatar.svg)
 """
 
 import os
@@ -22,9 +22,10 @@ from xml.sax.saxutils import escape as xml_escape
 
 random.seed(2026)
 
-LOGIN = os.environ.get("GITHUB_LOGIN", "kali")
+LOGIN = os.environ.get("GITHUB_LOGIN", "isaakito")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-OUT_PATH = os.environ.get("OUT_PATH", "assets/profile.svg")
+OUT_PATH = os.environ.get("OUT_PATH", "assets/profile-card.svg")
+AVATAR_OUT = os.environ.get("AVATAR_OUT", "assets/avatar.svg")
 
 # ---------------------------------------------------------------------------
 # Field list shown on the right, neofetch-style.
@@ -40,16 +41,17 @@ PROFILE_FIELDS = [
     ("Estado", "disponible para prácticas y freelance"),
 ]
 
-# ---- Kali color scheme -----------------------------------------------------
-BG_COLOR = "#0b1120"          # terminal window background (deep navy)
-TITLEBAR_COLOR = "#141c30"    # title bar strip
-TITLE_TEXT_COLOR = "#7f8aa6"
-ACCENT = "#5dc9f2"             # ASCII art color (light blue dots)
-HEADER_COLOR = "#e8384f"       # bold red "login@login" header + prompt user/path
-LABEL_COLOR = "#ffffff"        # bold field labels
-VALUE_COLOR = "#5dc9f2"        # field values (cyan/blue)
-PALETTE = ["#0b1120", "#e8384f", "#3ddc84", "#ffd166", "#4d8cff",
-           "#b16cff", "#39e0d0", "#e8e8e8"]
+# ---- Tokyo Night color scheme ----------------------------------------------
+BG_COLOR = "#1a1b26"          # terminal window background
+TITLEBAR_COLOR = "#16161e"    # title bar strip
+TITLE_TEXT_COLOR = "#7a88cf"
+BORDER_COLOR = "#2f3549"
+ACCENT = "#89ddff"             # ASCII art color (sky cyan)
+HEADER_COLOR = "#7aa2f7"       # header + prompt (blue)
+LABEL_COLOR = "#c0caf5"        # field labels
+VALUE_COLOR = "#bb9af7"        # field values (purple)
+PALETTE = ["#414868", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7",
+           "#bb9af7", "#7dcfff", "#c0caf5"]
 
 PROMPT_COMMANDS = [
     "ingeniería en ciencias de la computación",
@@ -67,7 +69,7 @@ RAMP = " .:-=+*#%@"
 
 CELL_W = 8.4
 CELL_H = 15.0
-ART_COLS = 64
+ART_COLS = 48
 
 TITLEBAR_H = 34
 
@@ -486,6 +488,147 @@ def build_svg(art_rows, fields):
 '''
 
 
+def _base_css():
+    return f"""
+      .art {{ font-family: 'Courier New', monospace; font-size: {CELL_H*0.82:.1f}px; fill: {ACCENT}; white-space: pre; }}
+      .header {{ font-family: 'Courier New', monospace; font-size: 18px; font-weight: bold; fill: {HEADER_COLOR}; }}
+      .rule {{ stroke: {HEADER_COLOR}; stroke-width: 1.4; opacity: 0.85; }}
+      .fieldline {{ font-family: 'Courier New', monospace; font-size: 13.5px; }}
+      .label {{ fill: {LABEL_COLOR}; font-weight: bold; }}
+      .value {{ fill: {VALUE_COLOR}; }}
+      .prompt {{ font-family: 'Courier New', monospace; font-size: 15px; font-weight: bold; fill: {HEADER_COLOR}; }}
+      .titletext {{ font-family: 'Courier New', monospace; font-size: 13px; fill: {TITLE_TEXT_COLOR}; }}
+      .promptcmd {{ font-family: 'Courier New', monospace; font-size: 15px; fill: {VALUE_COLOR}; white-space: pre; }}
+      .promptcursor {{ fill: {ACCENT}; }}
+      .fadein, .typewriter, .swatch {{ animation: fadeIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) both; }}
+      @keyframes fadeIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
+      @keyframes blink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
+    """
+
+
+def _chrome(width, height, title_text):
+    return f'''<rect x="0" y="0" width="{width:.0f}" height="{height:.0f}" rx="10" fill="{BG_COLOR}" />
+  <path d="M0,10 a10,10 0 0 1 10,-10 h{width-20:.0f} a10,10 0 0 1 10,10 v{TITLEBAR_H-10:.0f} h-{width:.0f} z"
+        fill="{TITLEBAR_COLOR}" />
+  <circle cx="24" cy="{TITLEBAR_H/2:.0f}" r="6" fill="#ff5f57" />
+  <circle cx="46" cy="{TITLEBAR_H/2:.0f}" r="6" fill="#febc2e" />
+  <circle cx="68" cy="{TITLEBAR_H/2:.0f}" r="6" fill="#28c840" />
+  <text x="{width/2:.0f}" y="{TITLEBAR_H/2 + 5:.0f}" text-anchor="middle" class="titletext">{xml_escape(title_text)}</text>
+  <line x1="0" y1="{TITLEBAR_H}" x2="{width:.0f}" y2="{TITLEBAR_H}" stroke="{BORDER_COLOR}" stroke-width="1" />'''
+
+
+def build_avatar_svg(art_rows):
+    PAD_A = 30
+    art_w = ART_COLS * CELL_W
+    art_h = len(art_rows) * CELL_H
+    width = art_w + 2 * PAD_A
+    height = TITLEBAR_H + PAD_A + art_h + PAD_A
+    art_top = TITLEBAR_H + PAD_A
+
+    lines = []
+    for i, row in enumerate(art_rows):
+        y = art_top + i * CELL_H + CELL_H * 0.8
+        delay = round(i * 0.045, 3)
+        lines.append(
+            f'\n  <text x="{PAD_A}" y="{y:.1f}" class="art fadein" style="animation-delay:{delay}s" '
+            f'textLength="{art_w:.1f}" lengthAdjust="spacingAndGlyphs" '
+            f'xml:space="preserve">{xml_escape(row)}</text>'
+        )
+
+    return f'''<svg width="{width:.0f}" height="{height:.0f}" viewBox="0 0 {width:.0f} {height:.0f}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>{_base_css()}</style>
+  </defs>
+  {_chrome(width, height, f"{LOGIN}@github: ~")}
+  {"".join(lines)}
+</svg>
+'''
+
+
+def build_info_svg(fields):
+    PAD = 34
+    HEADER_H = 26
+    RULE_GAP = 10
+    FIELD_LINE_H = 22
+    SWATCH = 20
+    SWATCH_GAP = 8
+    PROMPT_H = 62
+
+    header_y = TITLEBAR_H + PAD + HEADER_H
+    rule_y = header_y + RULE_GAP
+    fields_start_y = rule_y + 30
+
+    fields_h = len(fields) * FIELD_LINE_H
+    swatch_y = fields_start_y + fields_h + 14
+    info_bottom = swatch_y + SWATCH + 10
+    prompt_y = info_bottom + 30
+    height = prompt_y + PROMPT_H + 18
+
+    header_text = f"{LOGIN}@github"
+    rule_len = len(header_text) + 2
+    longest_field = max((len(f"{k}: {v}") for k, v in fields), default=0)
+
+    prompt_line1 = f"┌──({LOGIN}@github-[~]"
+    prompt_line2 = "└─$ "
+    typed_x = PAD + (len(prompt_line2) + 1) * 9.0
+    typed_y = prompt_y + 24
+    prompt_style, prompt_defs, prompt_cmd_svg, prompt_cursor_svg, cmd_max_w = build_prompt_typing_svg(
+        PROMPT_COMMANDS, typed_x, typed_y
+    )
+
+    width = max(
+        PAD + max(360, longest_field * 8.2) + PAD,
+        typed_x + cmd_max_w + PAD,
+    )
+
+    header_svg = (
+        f'<text x="{PAD}" y="{header_y}" class="header fadein" style="animation-delay:0.35s">'
+        f'{xml_escape(header_text)}</text>'
+        f'\n  <line x1="{PAD}" y1="{rule_y}" x2="{PAD + rule_len * 9.4}" y2="{rule_y}" class="rule" />'
+    )
+
+    field_lines = []
+    for i, (label, value) in enumerate(fields):
+        y = fields_start_y + i * FIELD_LINE_H
+        delay = 0.5 + i * 0.06
+        field_lines.append(
+            f'\n  <text x="{PAD}" y="{y}" class="fieldline typewriter" style="animation-delay:{delay:.2f}s">'
+            f'<tspan class="label">{xml_escape(label)}:</tspan> '
+            f'<tspan class="value">{xml_escape(value)}</tspan></text>'
+        )
+
+    swatch_lines = []
+    for i, color in enumerate(PALETTE):
+        x = PAD + i * (SWATCH + SWATCH_GAP)
+        delay = 0.5 + len(fields) * 0.06 + i * 0.05
+        swatch_lines.append(
+            f'\n  <rect x="{x:.1f}" y="{swatch_y:.1f}" width="{SWATCH}" height="{SWATCH}" rx="3" '
+            f'fill="{color}" stroke="{BORDER_COLOR}" stroke-width="1" class="swatch" style="animation-delay:{delay:.2f}s" />'
+        )
+
+    prompt_svg = (
+        f'<text x="{PAD}" y="{prompt_y}" class="prompt">{xml_escape(prompt_line1)}</text>'
+        f'\n  <text x="{PAD}" y="{typed_y}" class="prompt">{xml_escape(prompt_line2)}</text>'
+        f'\n  {prompt_cmd_svg}'
+        f'\n  {prompt_cursor_svg}'
+    )
+
+    return f'''<svg width="{width:.0f}" height="{height:.0f}" viewBox="0 0 {width:.0f} {height:.0f}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>{_base_css()}
+      {prompt_style}
+    </style>
+    {prompt_defs}
+  </defs>
+  {_chrome(width, height, f"{LOGIN}@github: ~")}
+  {header_svg}
+  {"".join(field_lines)}
+  {"".join(swatch_lines)}
+  {prompt_svg}
+</svg>
+'''
+
+
 def main():
     avatar_path = find_avatar()
     if avatar_path:
@@ -497,11 +640,14 @@ def main():
 
     fields = list(PROFILE_FIELDS)
 
-    svg = build_svg(art_rows, fields)
-    os.makedirs(os.path.dirname(OUT_PATH) or ".", exist_ok=True)
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
-        f.write(svg)
-    print(f"wrote {OUT_PATH}")
+    avatar_svg = build_avatar_svg(art_rows)
+    info_svg = build_info_svg(fields)
+
+    for path, svg in ((AVATAR_OUT, avatar_svg), (OUT_PATH, info_svg)):
+        os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(svg)
+        print(f"wrote {path}")
 
 
 if __name__ == "__main__":

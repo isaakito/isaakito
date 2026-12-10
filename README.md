@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/profile.svg" alt="Tarjeta de perfil animada de Isaac Aparicio Bravo" width="100%" />
+<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/avatar.svg" alt="Retrato ASCII animado de Isaac Aparicio Bravo" width="45%" />
+<img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/profile-card.svg" alt="Tarjeta de perfil animada de Isaac Aparicio Bravo" width="51%" />
 
 </div>
 
