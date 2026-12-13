@@ -10,6 +10,7 @@ on:
     paths-ignore:
       - "assets/avatar.svg"
       - "assets/profile-card.svg"
+      - "assets/tech-stack.svg"
 
 permissions:
   contents: write

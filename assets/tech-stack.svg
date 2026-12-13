@@ -1,0 +1,37 @@
+<svg width="820" height="430" viewBox="0 0 820 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lenguajes principales de isaakito">
+  <defs>
+    <style>
+      .titletext { font-family: 'Courier New', monospace; font-size: 13px; fill: #7a88cf; }
+      .header { font-family: 'Courier New', monospace; font-size: 18px; font-weight: bold; fill: #7aa2f7; }
+      .muted { font-family: 'Courier New', monospace; font-size: 11px; fill: #565f89; }
+      .lang { font-family: 'Courier New', monospace; font-size: 14px; font-weight: bold; fill: #c0caf5; }
+      .pct { font-family: 'Courier New', monospace; font-size: 13px; font-weight: bold; fill: #c0caf5; }
+      .center-name { font-family: 'Courier New', monospace; font-size: 27px; font-weight: bold; fill: #c0caf5; }
+      .center-pct { font-family: 'Courier New', monospace; font-size: 16px; font-weight: bold; fill: #7aa2f7; }
+      .slice, .legend-row, .bar { animation: fadeIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .bar { transform-box: fill-box; transform-origin: left center; animation: growBar 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes growBar { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: scaleX(1); } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="820" height="430" rx="10" fill="#1a1b26" />
+  <path d="M0,10 a10,10 0 0 1 10,-10 h800 a10,10 0 0 1 10,10 v24 h-820 z"
+        fill="#16161e" />
+  <circle cx="24" cy="17" r="6" fill="#ff5f57" />
+  <circle cx="46" cy="17" r="6" fill="#febc2e" />
+  <circle cx="68" cy="17" r="6" fill="#28c840" />
+  <text x="410" y="22" text-anchor="middle" class="titletext">isaakito@github: ~</text>
+  <line x1="0" y1="34" x2="820" y2="34" stroke="#1f2335" stroke-width="1" />
+
+  <text x="32" y="72" class="header">Lenguajes principales</text>
+  <text x="32" y="93" class="muted">distribución por bytes en repositorios públicos</text>
+
+  <path d="M 206.73 144.01 A 124 124 0 1 1 81.66 255.26 L 123.43 259.58 A 82 82 0 1 0 206.14 186.01 Z" fill="#7aa2f7" class="slice" style="animation-delay:0.15s" /><path d="M 82.06 251.82 A 124 124 0 0 1 116.67 180.97 L 146.59 210.45 A 82 82 0 0 0 123.70 257.30 Z" fill="#bb9af7" class="slice" style="animation-delay:0.24s" /><path d="M 119.14 178.54 A 124 124 0 0 1 175.59 147.54 L 185.55 188.34 A 82 82 0 0 0 148.22 208.84 Z" fill="#f7768e" class="slice" style="animation-delay:0.33s" /><path d="M 178.97 146.76 A 124 124 0 0 1 203.27 144.01 L 203.86 186.01 A 82 82 0 0 0 187.78 187.83 Z" fill="#e0af68" class="slice" style="animation-delay:0.42s" />
+
+  <text x="205" y="264" text-anchor="middle" class="center-name">Python</text>
+  <text x="205" y="292" text-anchor="middle" class="center-pct">76.9%</text>
+  <text x="205" y="314" text-anchor="middle" class="muted">del código público</text>
+
+  <g class="legend-row" style="animation-delay:0.45s"><rect x="392" y="139" width="12" height="12" rx="3" fill="#7aa2f7" /><text x="414" y="150" class="lang">Python</text><text x="785" y="150" text-anchor="end" class="pct">76.9%</text><rect x="414" y="159" width="330" height="5" rx="2.5" fill="#1f2335" /><rect x="414" y="159" width="253.6" height="5" rx="2.5" fill="#7aa2f7" class="bar" style="animation-delay:0.60s" /></g><g class="legend-row" style="animation-delay:0.55s"><rect x="392" y="191" width="12" height="12" rx="3" fill="#bb9af7" /><text x="414" y="202" class="lang">CSS</text><text x="785" y="202" text-anchor="end" class="pct">10.7%</text><rect x="414" y="211" width="330" height="5" rx="2.5" fill="#1f2335" /><rect x="414" y="211" width="35.5" height="5" rx="2.5" fill="#bb9af7" class="bar" style="animation-delay:0.70s" /></g><g class="legend-row" style="animation-delay:0.65s"><rect x="392" y="243" width="12" height="12" rx="3" fill="#f7768e" /><text x="414" y="254" class="lang">HTML</text><text x="785" y="254" text-anchor="end" class="pct">8.8%</text><rect x="414" y="263" width="330" height="5" rx="2.5" fill="#1f2335" /><rect x="414" y="263" width="29.1" height="5" rx="2.5" fill="#f7768e" class="bar" style="animation-delay:0.80s" /></g><g class="legend-row" style="animation-delay:0.75s"><rect x="392" y="295" width="12" height="12" rx="3" fill="#e0af68" /><text x="414" y="306" class="lang">JavaScript</text><text x="785" y="306" text-anchor="end" class="pct">3.6%</text><rect x="414" y="315" width="330" height="5" rx="2.5" fill="#1f2335" /><rect x="414" y="315" width="11.8" height="5" rx="2.5" fill="#e0af68" class="bar" style="animation-delay:0.90s" /></g>
+</svg>

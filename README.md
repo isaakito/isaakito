@@ -82,6 +82,30 @@
 
 ---
 
+<h3 align="center">Lenguajes principales</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/isaakito/isaakito/main/assets/tech-stack.svg" alt="Lenguajes principales de Isaac Aparicio Bravo" width="100%" />
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Actividad de contribuciones</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isaakito/isaakito/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isaakito/isaakito/output/pacman-contribution-graph.svg" />
+    <img alt="Gráfico de contribuciones estilo pacman" src="https://raw.githubusercontent.com/isaakito/isaakito/output/pacman-contribution-graph-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br>
+
+---
+
 <h3 align="center">Áreas de interés</h3>
 
 <p align="center">
@@ -100,6 +124,12 @@
   <a href="https://github.com/isaakito/sistema-asistencia-facial"><b>Sistema de asistencia por reconocimiento facial</b></a><br>
   <sub>Python · InsightFace · PostgreSQL · FAISS · PyQt6</sub><br>
   <sub>Reconocimiento facial en tiempo real con control de acceso y reportes de asistencia.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/isaakito/Proyecto_Faceidweb"><b>FaceID Web — Sistema de reconocimiento facial</b></a><br>
+  <sub>Python · FastAPI · InsightFace · PostgreSQL + pgvector · FAISS</sub><br>
+  <sub>Versión web del sistema FaceID con registro, reconocimiento en vivo y reportes de asistencia.</sub>
 </p>
 
 <p align="center">
