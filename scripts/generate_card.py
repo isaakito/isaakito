@@ -503,6 +503,12 @@ def _base_css():
       .fadein, .typewriter, .swatch {{ animation: fadeIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) both; }}
       @keyframes fadeIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
       @keyframes blink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
+      @media (prefers-reduced-motion: reduce) {{
+        .fadein, .typewriter, .swatch, .promptcmd, .promptcursor {{
+          animation: none !important;
+          opacity: 1 !important;
+        }}
+      }}
     """
 
 

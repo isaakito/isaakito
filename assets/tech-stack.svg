@@ -12,6 +12,9 @@
       .bar { transform-box: fill-box; transform-origin: left center; animation: growBar 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
       @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
       @keyframes growBar { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: scaleX(1); } }
+      @media (prefers-reduced-motion: reduce) {
+        .slice, .legend-row, .bar { animation: none !important; opacity: 1 !important; transform: none !important; }
+      }
     </style>
   </defs>
 
@@ -24,7 +27,7 @@
   <text x="410" y="22" text-anchor="middle" class="titletext">isaakito@github: ~</text>
   <line x1="0" y1="34" x2="820" y2="34" stroke="#1f2335" stroke-width="1" />
 
-  <text x="32" y="72" class="header">Lenguajes principales</text>
+  <text x="32" y="72" class="header">Uso de lenguajes</text>
   <text x="32" y="93" class="muted">distribución por bytes en repositorios públicos</text>
 
   <path d="M 206.73 144.01 A 124 124 0 1 1 81.66 255.26 L 123.43 259.58 A 82 82 0 1 0 206.14 186.01 Z" fill="#7aa2f7" class="slice" style="animation-delay:0.15s" /><path d="M 82.06 251.82 A 124 124 0 0 1 116.67 180.97 L 146.59 210.45 A 82 82 0 0 0 123.70 257.30 Z" fill="#bb9af7" class="slice" style="animation-delay:0.24s" /><path d="M 119.14 178.54 A 124 124 0 0 1 175.59 147.54 L 185.55 188.34 A 82 82 0 0 0 148.22 208.84 Z" fill="#f7768e" class="slice" style="animation-delay:0.33s" /><path d="M 178.97 146.76 A 124 124 0 0 1 203.27 144.01 L 203.86 186.01 A 82 82 0 0 0 187.78 187.83 Z" fill="#e0af68" class="slice" style="animation-delay:0.42s" />

@@ -143,6 +143,9 @@ def build_svg(langs):
       .bar {{ transform-box: fill-box; transform-origin: left center; animation: growBar 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }}
       @keyframes fadeIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
       @keyframes growBar {{ from {{ opacity: 0; transform: scaleX(0); }} to {{ opacity: 1; transform: scaleX(1); }} }}
+      @media (prefers-reduced-motion: reduce) {{
+        .slice, .legend-row, .bar {{ animation: none !important; opacity: 1 !important; transform: none !important; }}
+      }}
     </style>
   </defs>
 
@@ -155,7 +158,7 @@ def build_svg(langs):
   <text x="{WIDTH / 2:.0f}" y="{TITLEBAR_H / 2 + 5:.0f}" text-anchor="middle" class="titletext">{xml_escape(LOGIN)}@github: ~</text>
   <line x1="0" y1="{TITLEBAR_H}" x2="{WIDTH}" y2="{TITLEBAR_H}" stroke="{BORDER_COLOR}" stroke-width="1" />
 
-  <text x="32" y="72" class="header">Lenguajes principales</text>
+  <text x="32" y="72" class="header">Uso de lenguajes</text>
   <text x="32" y="93" class="muted">distribución por bytes en repositorios públicos</text>
 
   {"".join(slices)}
