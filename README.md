@@ -47,7 +47,7 @@
 
 <p align="center">
   <b>Ingeniería en Ciencias de la Computación</b><br>
-  <sub>Instituto de Estudios Superiores A.C. · 2023 – actualidad (7.º semestre)</sub>
+  <sub>Instituto de Estudios Superiores A.C. · 2023 – actualidad</sub>
 </p>
 
 <p align="center">
