@@ -12,7 +12,7 @@
 <h3 align="center">Sobre mí</h3>
 
 <p align="center">
-  Estudiante de séptimo semestre de <b>Ingeniería en Ciencias de la Computación</b>.<br>
+  Estudiante de <b>Ingeniería en Ciencias de la Computación</b>.<br>
   Me enfoco en <b>Python</b>, <b>visión por computadora</b>, <b>análisis de datos</b> e <b>inteligencia artificial</b>.<br>
   Tengo experiencia en desarrollo web, automatización y soporte de sistemas.
 </p>
@@ -54,18 +54,6 @@
   <b>Cursos</b><br>
   <sub>Robótica y Mecatrónica — Instituto de Estudios Superiores A.C. (2026)</sub><br>
   <sub>Análisis y Gestión del Riesgo — Santander Open Academy (2026)</sub>
-</p>
-
-<br>
-
----
-
-<h3 align="center">Conecta conmigo</h3>
-
-<p align="center">
-  <a href="https://github.com/isaakito"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/isaakito?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-000000?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Repositorios" /></a>
-  <a href="https://isaakito.github.io/la-divina-web/"><img src="https://img.shields.io/badge/La%20Divina-000000?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="La Divina en vivo" /></a>
 </p>
 
 <br>
